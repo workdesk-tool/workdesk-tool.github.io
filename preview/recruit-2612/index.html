@@ -772,6 +772,7 @@
           <label for="message">ご質問・ご希望など</label>
           <textarea id="message" name="message" placeholder="見学の希望日、入職できる時期など"></textarea>
         </div>
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
         <p class="agree">お送りいただいた個人情報は、採用に関するご連絡の目的にのみ利用します。目的以外には利用せず、適切に管理します。</p>
         <div>
           <button class="btn" type="submit">この内容で問い合わせる</button>
@@ -791,25 +792,55 @@
 </footer>
 
 <script>
-  // 問い合わせ先メールアドレス（送信ボタンで応募者のメールアプリが開き、この宛先に入力内容が入る）
+  // 問い合わせ先メールアドレス（フォーム送信サービス FormSubmit 経由でこの宛先にメールが届く）
+  // 初回の送信で、この宛先に「Activate Form」の確認メールが届く。押すと以後の送信が届くようになる。
   const CONTACT_TO = "koshuukai.ad@gmail.com";
+  const ENDPOINT = `https://formsubmit.co/ajax/${CONTACT_TO}`;
+  const TEL_NOTE = "お手数ですが、お電話（吉祥寺 0120-203-640／三鷹 0120-970-967）でご連絡ください。";
 
   const form = document.getElementById("applyForm");
   const notice = document.getElementById("notice");
-  form.addEventListener("submit", (e) => {
+  const submitBtn = form.querySelector('button[type="submit"]');
+  const show = (msg) => { notice.className = "notice show"; notice.textContent = msg; notice.scrollIntoView({ block: "center", behavior: "smooth" }); };
+  form.addEventListener("submit", async (e) => {
     e.preventDefault();
-    notice.className = "notice show";
     if (!form.reportValidity()) {
-      notice.textContent = "未入力の必須項目があります。ご確認ください。";
+      show("未入力の必須項目があります。ご確認ください。");
       return;
     }
-    if (!CONTACT_TO) {
-      notice.textContent = "送信先の設定中です。お急ぎの場合はお電話（吉祥寺 0120-203-640／三鷹 0120-970-967）でご連絡ください。";
-      return;
+    if (form.elements._honey.value) return; // 迷惑送信よけ
+    const f = form.elements;
+    const payload = {
+      "応募する職種": f.job.value,
+      "お名前": f.name.value,
+      "フリガナ": f.kana.value,
+      "電話番号": f.tel.value,
+      "メールアドレス": f.mail.value,
+      "ご質問・ご希望など": f.message.value || "（なし）",
+      _subject: `【採用応募】${f.job.value}／${f.name.value} 様`,
+      _replyto: f.mail.value,
+      _template: "table",
+      _captcha: "false"
+    };
+    submitBtn.disabled = true;
+    submitBtn.textContent = "送信しています…";
+    try {
+      const res = await fetch(ENDPOINT, { method: "POST", headers: { "Accept": "application/json" }, body: new URLSearchParams(payload) });
+      const json = await res.json().catch(() => ({}));
+      if (res.ok && String(json.success) === "true") {
+        form.reset();
+        show("送信しました。内容を確認のうえ、担当者からご連絡いたします。");
+      } else if (/activat/i.test(json.message || "")) {
+        show("送信先の受付準備中のため、送信できませんでした。" + TEL_NOTE);
+      } else {
+        show("送信できませんでした。時間をおいてもう一度お試しいただくか、" + TEL_NOTE);
+      }
+    } catch (err) {
+      show("通信できず、送信できませんでした。時間をおいてもう一度お試しいただくか、" + TEL_NOTE);
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = "この内容で問い合わせる";
     }
-    const data = new FormData(form);
-    const lines = [...data.entries()].map(([k, v]) => `${k}: ${v}`).join("\n");
-    location.href = `mailto:${CONTACT_TO}?subject=${encodeURIComponent("採用応募（HPより）")}&body=${encodeURIComponent(lines)}`;
   });
 
   // 職種一覧から移動したとき、見出しにフォーカスを移す（読み上げソフト向け）
