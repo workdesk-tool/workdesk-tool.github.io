@@ -174,7 +174,12 @@
     .h-clinics { display: none; }
     .flow { grid-template-columns: 1fr 1fr; }
   }
+  .to-top { position: fixed; right: 20px; bottom: 24px; z-index: 40; width: 48px; height: 48px; display: grid; place-items: center; border: 1px solid var(--ink); border-radius: 50%; background: #fff; color: var(--ink); text-decoration: none; box-shadow: 0 2px 8px rgba(0,0,0,.12); opacity: 0; visibility: hidden; transition: opacity .2s, visibility .2s; }
+  .to-top.is-show { opacity: 1; visibility: visible; }
+  .to-top:hover, .to-top:focus-visible { background: var(--ink); color: #fff; }
+  .to-top svg { width: 20px; height: 20px; }
   @media (max-width: 760px) {
+    .to-top { bottom: 76px; right: 14px; }
     header.top .bar { min-height: 56px; padding-left: 16px; }
     .brand { gap: 8px; }
     .brand-name { font-size: 16px; }
@@ -834,6 +839,15 @@
     window.addEventListener("resize", update);
     update();
   });
+
+  // トップに戻るボタン（一定量スクロールしたら表示）
+  document.addEventListener("DOMContentLoaded", () => {
+    const toTop = document.getElementById("toTop");
+    const toggleToTop = () => toTop.classList.toggle("is-show", window.scrollY > 600);
+    window.addEventListener("scroll", toggleToTop, { passive: true });
+    toggleToTop();
+  });
 </script>
+<a class="to-top" id="toTop" href="#" aria-label="トップに戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg></a>
 </body>
 </html>
