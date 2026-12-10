@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>採用情報｜クリニックA・クリニックB（医療法人）</title>
+<meta name="description" content="医療法人の採用情報。クリニックA、クリニックBの募集職種・募集要項・クリニック紹介動画・応募の流れ。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #222222;
+    --sub: #555555;
+    --line: #dddddd;
+    --paper: #ffffff;
+    --tint: #f5f5f5;
+    --brand: #ff6f00;
+    --brand-ink: #b84e00;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Noto Sans JP", sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--ink);
+    background: var(--paper);
+    word-break: auto-phrase;
+  }
+  h1, h2, h3 { font-weight: 700; margin: 0; line-height: 1.4; }
+  h2.sec {
+    font-family: "Noto Serif JP", serif;
+    font-size: 28px;
+    padding-left: 16px;
+    border-left: 4px solid var(--brand);
+    margin-bottom: 32px;
+  }
+  p { margin: 0 0 16px; }
+  a { color: var(--brand-ink); }
+  img, video { max-width: 100%; display: block; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  section { padding: 96px 0; }
+  section[id] { scroll-margin-top: 64px; }
+  section.tint { background: var(--tint); }
+  .note { font-size: 14px; color: var(--sub); }
+  .todo { background: #fff3e0; color: var(--brand-ink); padding: 0 6px; font-size: 14px; }
+
+  /* header */
+  header.top { border-bottom: 1px solid var(--line); background: #fff; position: sticky; top: 0; z-index: 10; }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo { font-family: "Noto Serif JP", serif; font-weight: 700; color: var(--brand-ink); font-size: 18px; text-decoration: none; }
+  nav.gnav a { color: var(--ink); text-decoration: none; margin-left: 20px; font-size: 14px; }
+  .btn {
+    display: inline-block; background: var(--brand-ink); color: #fff; text-decoration: none;
+    border-radius: 4px; padding: 0 32px; height: 48px; line-height: 48px; font-weight: 700; border: 0; cursor: pointer; font-size: 16px;
+  }
+  .btn:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, video:focus-visible {
+    outline: 3px solid #1a73e8; outline-offset: 2px;
+  }
+
+  /* hero */
+  .hero { padding: 72px 0 0; }
+  .hero-clinics { margin: 0 0 12px; font-family: "Noto Serif JP", serif; font-weight: 600; font-size: 20px; line-height: 1.7; }
+  .hero-clinics span { display: block; }
+  .hero h1 { font-family: "Noto Serif JP", serif; font-size: 56px; letter-spacing: .08em; margin-bottom: 28px; }
+  .hero .lead { color: var(--sub); max-width: 40em; margin-bottom: 32px; }
+  .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
+  .hero-actions a.text { min-height: 48px; display: inline-flex; align-items: center; text-underline-offset: 4px; }
+  .hero-photo { margin: 56px 0 0; }
+  .hero-photo img { width: 100%; aspect-ratio: 1600 / 595; object-fit: cover; }
+  .hero-photo figcaption { font-size: 14px; color: var(--sub); padding: 8px 24px 0; max-width: 1040px; margin: 0 auto; }
+
+  /* jobs index */
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .job-directory { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; }
+  .job-directory h3 { font-size: 20px; }
+  .job-links { margin: 16px 0 0; padding: 0; list-style: none; border-top: 2px solid var(--ink); }
+  .job-links li { border-bottom: 1px solid var(--line); }
+  .job-links a {
+    display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+    gap: 2px 16px; padding: 12px 4px; min-height: 48px; text-decoration: none;
+  }
+  .job-links strong { text-decoration: underline; text-underline-offset: 4px; }
+  .job-links span.kind { color: var(--sub); font-size: 14px; }
+  .job-links a:hover, .job-links a:focus-visible { background: #fff4e9; }
+
+  /* movie */
+  .movies { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
+  .movies h3 { font-size: 18px; margin-bottom: 12px; }
+  .movies video { width: 100%; aspect-ratio: 16 / 9; background: #000; }
+  .movies p { margin: 12px 0 0; color: var(--sub); font-size: 15px; }
+
+  /* env */
+  .env-list { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 48px; margin: 0; padding: 0; list-style: none; }
+  .env-list li { border-top: 1px solid var(--line); padding-top: 16px; }
+  .env-list strong { display: block; margin-bottom: 4px; font-size: 17px; }
+
+  /* job details */
+  .common { background: #fff; border: 1px solid var(--line); padding: 24px 28px; margin-bottom: 16px; }
+  .common dl { display: grid; grid-template-columns: 120px 1fr; gap: 8px 24px; margin: 0; }
+  .common dt { font-weight: 700; color: var(--sub); }
+  .common dd { margin: 0; }
+  .job-block { padding: 56px 0 40px; border-bottom: 1px solid var(--line); }
+  .job-block:last-of-type { border-bottom: 0; }
+  h3.job { font-size: 22px; margin-bottom: 20px; scroll-margin-top: 80px; }
+  h3.job small { display: block; font-size: 14px; font-weight: 400; color: var(--sub); margin-bottom: 4px; }
+  .job-meta { display: grid; grid-template-columns: 140px 1fr; margin: 0; border-top: 1px solid var(--line); }
+  .job-meta dt, .job-meta dd { padding: 14px 0; border-bottom: 1px solid var(--line); margin: 0; }
+  .job-meta dt { font-weight: 700; color: var(--sub); padding-right: 16px; }
+  .job-meta dd ul { margin: 0; padding-left: 1.2em; }
+  .job-meta dd .wage { font-size: 18px; font-weight: 700; }
+  .back { display: inline-block; margin-top: 16px; font-size: 14px; }
+
+  /* flow */
+  .flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; margin: 0; padding: 0; list-style: none; }
+  .flow li { border-top: 2px solid var(--ink); padding-top: 16px; font-size: 15px; }
+  .flow .n { font-weight: 700; color: var(--brand-ink); }
+
+  /* about */
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+  .about-grid h3 { font-size: 20px; margin-bottom: 16px; }
+  .about-grid dl { display: grid; grid-template-columns: 110px 1fr; gap: 10px 20px; margin: 0 0 20px; font-size: 15px; }
+  .about-grid dt { font-weight: 700; color: var(--sub); }
+  .about-grid dd { margin: 0; }
+  .about-grid iframe { width: 100%; height: 240px; border: 0; }
+
+  /* form */
+  form.apply { display: grid; gap: 24px; max-width: 720px; }
+  form.apply label { display: block; font-weight: 700; margin-bottom: 8px; }
+  form.apply .req { color: var(--brand-ink); font-size: 14px; margin-left: 8px; font-weight: 400; }
+  form.apply input, form.apply select, form.apply textarea {
+    width: 100%; font: inherit; font-size: 16px; padding: 12px 14px; border: 1px solid #bbb; border-radius: 4px; background: #fff; color: var(--ink); min-height: 48px;
+  }
+  form.apply textarea { min-height: 140px; }
+  .agree { font-size: 14px; color: var(--sub); }
+  .notice { display: none; padding: 16px; background: #fff3e0; border-left: 4px solid var(--brand); }
+  .notice.show { display: block; }
+
+  footer.site { background: var(--ink); color: #fff; padding: 48px 0; font-size: 14px; }
+  footer.site a { color: #fff; }
+
+  @media (max-width: 900px) {
+    nav.gnav { display: none; }
+    .flow { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 760px) {
+    section { padding: 64px 0; }
+    .hero { padding: 48px 0 0; }
+    .hero-clinics { font-size: 17px; }
+    .hero h1 { font-size: 40px; }
+    .hero-photo { margin-top: 40px; }
+    .hero-photo img { aspect-ratio: 3 / 2; }
+    h2.sec { font-size: 24px; }
+    .job-directory, .movies, .env-list, .about-grid, .flow { grid-template-columns: 1fr; gap: 32px; }
+    .common { padding: 20px; }
+    .common dl, .job-meta, .about-grid dl { grid-template-columns: 1fr; }
+    .common dt { margin-top: 8px; }
+    .job-meta dt { border-bottom: 0; padding-bottom: 0; }
+    .job-meta dd { padding-top: 4px; }
+    .about-grid dl { gap: 2px; }
+    .about-grid dt { margin-top: 10px; }
+    .btn { width: 100%; text-align: center; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top">医療法人</a>
+    <nav class="gnav" aria-label="採用ページ内">
+      <a href="#jobs">募集職種</a>
+      <a href="#movie">クリニック紹介</a>
+      <a href="#env">働く環境</a>
+      <a href="#kichijoji">吉祥寺の募集要項</a>
+      <a href="#mitaka">三鷹の募集要項</a>
+      <a href="#flow">応募の流れ</a>
+      <a href="#apply">問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. ファーストビュー -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="hero-clinics"><span>クリニックA</span><span>クリニックB</span></p>
+      <h1>採用情報</h1>
+      <p class="lead">医療法人は、吉祥寺駅に隣接するクリニックAと、井の頭公園の近くにあるクリニックBを運営しています。</p>
+      <div class="hero-actions">
+        <a class="btn" href="#apply">応募・見学の問い合わせをする</a>
+        <a class="text" href="#jobs">募集職種を見る</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="img/staff.jpg" width="1600" height="595" alt="クリニックAの歯科医師とスタッフの集合写真">
+    </figure>
+  </section>
+
+  <!-- 2. 募集職種 -->
+  <section class="tint" id="jobs">
+    <div class="wrap">
+      <h2 class="sec">募集職種</h2>
+      <p>職種名を押すと、その職種の募集要項に移動します。</p>
+      <div class="job-directory">
+        <div>
+          <h3>クリニックA</h3>
+          <ul class="job-links">
+            <li><a href="#kichijoji-dentist"><strong>歯科医師<span class="sr-only">（吉祥寺）</span></strong><span class="kind">契約職員</span></a></li>
+            <li><a href="#kichijoji-general-dentist"><strong>一般歯科医師<span class="sr-only">（吉祥寺）</span></strong><span class="kind">パート・アルバイト</span></a></li>
+            <li><a href="#kichijoji-orthodontist"><strong>矯正歯科医師<span class="sr-only">（吉祥寺）</span></strong><span class="kind">パート・アルバイト</span></a></li>
+            <li><a href="#kichijoji-hygienist"><strong>歯科衛生士<span class="sr-only">（吉祥寺）</span></strong><span class="kind">契約職員</span></a></li>
+            <li><a href="#kichijoji-implant-hygienist"><strong>インプラント担当衛生士<span class="sr-only">（吉祥寺）</span></strong><span class="kind">契約職員</span></a></li>
+            <li><a href="#kichijoji-assistant"><strong>歯科助手<span class="sr-only">（吉祥寺）</span></strong><span class="kind">契約職員</span></a></li>
+            <li><a href="#kichijoji-implant-assistant"><strong>インプラント担当歯科助手<span class="sr-only">（吉祥寺）</span></strong><span class="kind">契約職員</span></a></li>
+            <li><a href="#kichijoji-reception"><strong>医療事務・受付<span class="sr-only">（吉祥寺）</span></strong><span class="kind">契約職員</span></a></li>
+            <li><a href="#kichijoji-technician"><strong>歯科技工士<span class="sr-only">（吉祥寺・契約職員）</span></strong><span class="kind">契約職員</span></a></li>
+            <li><a href="#kichijoji-technician-part"><strong>歯科技工士<span class="sr-only">（吉祥寺・パート）</span></strong><span class="kind">パート・アルバイト</span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>クリニックB</h3>
+          <ul class="job-links">
+            <li><a href="#mitaka-hygienist"><strong>歯科衛生士<span class="sr-only">（三鷹）</span></strong><span class="kind">契約職員</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. クリニック紹介（動画） -->
+  <section id="movie">
+    <div class="wrap">
+      <h2 class="sec">クリニック紹介</h2>
+      <p>院内の様子や、働いているスタッフを動画でご覧いただけます（各約2分・音声あり）。</p>
+      <div class="movies">
+        <div>
+          <h3>クリニックA</h3>
+          <video controls preload="none" playsinline poster="video/clinic-01_poster.jpg" aria-label="クリニックAの紹介動画">
+            <source src="video/clinic-01.mp4" type="video/mp4">
+          </video>
+          <p>吉祥寺駅北口に隣接する総合歯科です。診療室の様子のほか、スタッフが年3回受けている専門教育の様子も紹介しています。</p>
+        </div>
+        <div>
+          <h3>クリニックB</h3>
+          <video controls preload="none" playsinline poster="video/clinic-02_poster.jpg" aria-label="クリニックBの紹介動画">
+            <source src="video/clinic-02.mp4" type="video/mp4">
+          </video>
+          <p>吉祥寺駅・井の頭公園駅から徒歩10分。大人からお子さままで来院され、キッズルームもある医院です。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 働く環境 -->
+  <section class="tint" id="env">
+    <div class="wrap">
+      <h2 class="sec">働く環境</h2>
+      <ul class="env-list">
+        <li><strong>年間休日132日・夏冬は最大8連休</strong>常勤の職種は週休2日（職種により完全週休2日）と祝日休み。夏季3日・冬季4日の休暇で、クリニックは夏・冬とも8日間休診になります。帰省や旅行の時間も取れます。</li>
+        <li><strong>上京の支えになる制度</strong>武蔵野市・三鷹市・練馬区・調布市・小金井市・国分寺市へ転居する方に、引っ越し手当（上限50,000円・規定あり）があります。地方出身の方を歓迎しています。</li>
+        <li><strong>残業はほとんどありません</strong>職種により月平均0〜2時間程度です（実績）。</li>
+        <li><strong>教育と研修</strong>研修担当が実技を含めて指導します。講習会費の一部負担、資格取得支援があり、スタッフは年3回の専門教育を受けています。</li>
+        <li><strong>社会保険と家庭との両立</strong>常勤の職種は雇用・労災・健康保険・厚生年金に加入。育児支援の制度があります。</li>
+        <li><strong>自分と家族の歯の治療</strong>本採用後は保険の歯科治療費を全額負担。勤続1年後からは、保険外の治療も本人とご家族が割引で受けられます。</li>
+      </ul>
+      <p class="note" style="margin-top:24px;">※職種・雇用形態によって条件が異なります。詳しくは各募集要項をご覧ください。</p>
+    </div>
+  </section>
+
+  <!-- 5. 吉祥寺 募集要項 -->
+  <section id="kichijoji">
+    <div class="wrap">
+      <h2 class="sec">クリニックA 募集要項</h2>
+      <div class="common">
+        <dl>
+          <dt>勤務地</dt><dd>東京都武蔵野市吉祥寺本町1-4-18 ジョージフォーラムビル5階・3階（5階受付）</dd>
+          <dt>アクセス</dt><dd>JR中央・総武線、京王井の頭線、地下鉄東西線「吉祥寺駅」北口に隣接（徒歩0分）。バス通勤もできます。</dd>
+          <dt>選考</dt><dd>応募から内定までは平均1週間〜1ヶ月です。在職中の方も入職時期をご相談いただけます。見学もできます。</dd>
+        </dl>
+      </div>
+
+      <!-- 歯科医師（契約職員） -->
+      <div class="job-block">
+        <h3 class="job" id="kichijoji-dentist" tabindex="-1"><small>クリニックA</small>歯科医師（契約職員）</h3>
+        <dl class="job-meta">
+          <dt>給与</dt><dd><span class="wage">月給 700,000円 〜 1,000,000円</span></dd>
+          <dt>給与の備考</dt><dd>最低保証 700,000円。歩合（保険2割・自費2割）。引っ越し手当 上限50,000円（規定あり。武蔵野市・三鷹市・練馬区・調布市・小金井市・国分寺市へ転居する方）。交通費全額支給。試用期間8ヶ月（条件の変更なし）。</dd>
+          <dt>仕事内容</dt><dd>歯科医師業務全般（保険治療・自費治療）とコンサルティング業務。担当医制で、1人あたり30分の予約、1日約16名の治療です。インプラント治療・矯正治療は行いません。</dd>
+          <dt>雇用期間</dt><dd>8ヶ月。期間満了後、勤務態度等に問題がなければ原則として正職員へ登用します（登用前提の採用）。<br>業務内容・就業場所の変更範囲：変更なし</dd>
+          <dt>勤務時間</dt><dd>9:50〜19:10（9:50〜14:00／15:00〜19:10）。休憩60分（14:00〜15:00）。残業なし（実績 月0時間程度）。</dd>
+          <dt>休日・休暇</dt><dd>週休2日（平日1日・日曜）、祝日。年間休日132日。夏季休暇3日・冬季休暇4日（最大8連休）、年末年始休暇。有給休暇（平均取得16日・消化率70%）。</dd>
+          <dt>待遇・福利厚生</dt><dd>社会保険（雇用・労災・健康保険・厚生年金）、ハラスメント相談窓口、健康診断費用の一部負担、インフルエンザ・コロナワクチン費用の全額負担、保険歯科治療費の全額負担（本採用後）、保険外治療の割引（勤続1年後・本人と家族）、施設内全面禁煙、定年制。</dd>
+          <dt>教育・研修</dt><dd>院長のもとで約2週間の研修があります。資格取得支援。</dd>
+          <dt>応募要件</dt><dd>歯科医師免許。臨床経験4年以上（研修医期間を含む）。自費診療を積極的にすすめられる方。一般歯科臨床全般（診察・診断・CT/レントゲン読影、CR修復、根管治療、歯周基本治療、補綴物・義歯の形成・装着・調整、普通抜歯、セラミック修復など）ができる方。</dd>
+          <dt>歓迎要件</dt><dd>保険・自費あわせて月平均3,500,000円以上の実績がある方。治療計画を立て、自由診療を提案・契約できる方。経験者優遇。</dd>
+        </dl>
+        <a class="back" href="#jobs">募集職種の一覧に戻る</a>
+      </div>
+
+      <!-- 一般歯科医師（パート） -->
+      <div class="job-block">
+        <h3 class="job" id="kichijoji-general-dentist" tabindex="-1"><small>クリニックA</small>一般歯科医師（パート・アルバイト）</h3>
+        <dl class="job-meta">
+          <dt>給与</dt><dd><span class="wage">日給 30,000円 〜 50,000円</span></dd>
+          <dt>給与の備考</dt><dd>1日の最低保証 30,000円。歩合（保険2割・自費2割）。通勤手当全額支給。試用期間6ヶ月（条件の変更なし）。</dd>
+          <dt>仕事内容</dt><dd>一般歯科医師業務全般（保険治療・自費治療・コンサルティング）。インプラント治療・矯正治療は行いません。基本は担当医制です。初診の方は口腔内写真などの資料をしっかり取り、2回目の来院で治療説明と自費治療のお申し込みを行います。</dd>
+          <dt>雇用期間</dt><dd>3年または5年（以降は都度更新）。</dd>
+          <dt>勤務時間</dt><dd>毎週土曜日 9:55〜19:00。休憩60分（14:00〜15:00）。残業はほぼありません。</dd>
+          <dt>休日・休暇</dt><dd>土曜日以外・祝日（勤務は週1日）。有給休暇（消化率70%）。</dd>
+          <dt>待遇・福利厚生</dt><dd>労災保険、社員登用あり、副業OK、ハラスメント相談窓口、施設内全面禁煙、独自の応援金 100,000円（本採用時）、インフルエンザ・コロナワクチン費用の全額負担。</dd>
+          <dt>応募要件</dt><dd>歯科医師免許。臨床経験4年以上（研修医期間を含む）。自費診療を積極的にすすめられる方。一般歯科臨床全般（診察・診断・CT/レントゲン読影、CR修復、根管治療、歯周基本治療、補綴物・義歯の形成・装着・調整、普通抜歯、セラミック修復など）ができる方。</dd>
+          <dt>歓迎要件</dt><dd>保険・自費あわせて月平均3,500,000円以上の実績がある方。治療計画を立て、自由診療を提案・契約できる方。経験者優遇。</dd>
+        </dl>
+        <a class="back" href="#jobs">募集職種の一覧に戻る</a>
+      </div>
+
+      <!-- 矯正歯科医師（パート） -->
+      <div class="job-block">
+        <h3 class="job" id="kichijoji-orthodontist" tabindex="-1"><small>クリニックA</small>矯正歯科医師（パート・アルバイト）</h3>
+        <dl class="job-meta">
+          <dt>給与</dt><dd><span class="wage">時給 8,500円（火〜金）／10,000円（土）</span><br>日給 51,000円 〜 60,000円（時給 × 6時間）</dd>
+          <dt>給与の備考</dt><dd>歩合（インビザライン・ワイヤー矯正・床矯正 1契約につき5,000円）。交通費全額支給。試用期間6ヶ月（条件の変更なし）。</dd>
+          <dt>仕事内容</dt><dd>ワイヤー矯正治療、小児矯正治療。AtoZ診断ソフトで分析・診断し、コンサルティングを行います。1人あたり30分の予約で、2ユニットを使用します（担当医制）。矯正治療の7割が表側のワイヤー矯正で、患者さまは基本的に成人です。矯正担当の歯科衛生士・歯科助手がサポートし、一般歯科の先生と連携して治療を進めます。</dd>
+          <dt>雇用期間</dt><dd>3年または5年（以降は都度更新）。</dd>
+          <dt>勤務時間</dt><dd>10:00〜17:00（最終予約16:30）。休憩60分（14:00〜15:00）。短時間勤務も相談できます。残業なし。</dd>
+          <dt>休日・休暇</dt><dd>日曜・祝祭日。週1日から勤務できます（平日のみ・土曜のみも可）。産休・育休・介護休業。有給休暇（消化率70%）。</dd>
+          <dt>待遇・福利厚生</dt><dd>労災保険、ハラスメント相談窓口、復職制度（産前産後・育児・介護休業）、施設内全面禁煙、副業OK、インフルエンザ・コロナワクチン費用の全額負担、保険歯科治療費の全額負担、保険外治療の割引（勤続1年後）。</dd>
+          <dt>応募要件</dt><dd>歯科医師免許。矯正歯科学会の認定医。ワイヤー矯正50症例以上、小児の床矯正30症例以上の経験。3年以上勤務できる方。</dd>
+          <dt>歓迎要件</dt><dd>インビザライン矯正ができる方。</dd>
+        </dl>
+        <a class="back" href="#jobs">募集職種の一覧に戻る</a>
+      </div>
+
+      <!-- 歯科衛生士（契約職員） -->
+      <div class="job-block">
+        <h3 class="job" id="kichijoji-hygienist" tabindex="-1"><small>クリニックA</small>歯科衛生士（契約職員）</h3>
+        <dl class="job-meta">
+          <dt>給与</dt><dd><span class="wage">月給 328,000円 〜 380,000円</span></dd>
+          <dt>給与の備考</dt><dd>歩合手当（月平均5,000〜10,000円・院内規定による。本採用時から）。引っ越し手当 上限50,000円（本採用時・規定エリアへ転居する方）。通勤手当全額支給。昇給（4月）、賞与（6月・12月）。固定残業代なし（残業代は別途支給）。試用期間6ヶ月（期間中は月給306,000〜360,000円）。</dd>
+          <dt>仕事内容</dt><dd>歯科衛生士業務と診療補助（一般・矯正・インプラント）。印象採得（基本はCADを使用。院内に4台）、口腔内写真の撮影、患者さま担当制での定期検診の管理（4ヶ月に1回程度）など。総合歯科のため、さまざまな業務に携われます。</dd>
+          <dt>雇用期間</dt><dd>6ヶ月。期間満了後、原則として正職員へ登用します（登用前提の採用）。<br>業務内容・就業場所の変更範囲：変更なし</dd>
+          <dt>勤務時間</dt><dd>9:30〜19:30。休憩60分（14:00〜15:00）。19:30には必ず業務を終えます。残業 月平均0時間程度。</dd>
+          <dt>休日・休暇</dt><dd>完全週休2日（日曜・平日1日）、祝日。年間休日132日。夏季休暇3日・冬季休暇4日（クリニックは8日間休診）、年末年始休暇。有給休暇（平均取得16日・消化率70%）。</dd>
+          <dt>待遇・福利厚生</dt><dd>社会保険（雇用・労災・健康保険・厚生年金）、引っ越し手当、育児支援、ハラスメント相談窓口、健康診断費用の一部負担、インフルエンザ・コロナワクチン費用の全額負担、保険歯科治療費の全額負担（本採用後）、保険外治療の割引（勤続1年後・本人と家族）、施設内全面禁煙、定年制。</dd>
+          <dt>教育・研修</dt><dd>未経験の方・経験者とも、研修担当が実技を含めて研修します。講習会費の一部負担、資格取得支援。</dd>
+          <dt>応募要件</dt><dd>歯科衛生士免許。新卒の方、ブランクのある方も歓迎します。</dd>
+          <dt>歓迎要件</dt><dd>経験者優遇。</dd>
+        </dl>
+        <a class="back" href="#jobs">募集職種の一覧に戻る</a>
+      </div>
+
+      <!-- インプラント担当衛生士（契約職員） -->
+      <div class="job-block">
+        <h3 class="job" id="kichijoji-implant-hygienist" tabindex="-1"><small>クリニックA</small>インプラント担当衛生士（契約職員）</h3>
+        <dl class="job-meta">
+          <dt>給与</dt><dd><span class="wage">月給 333,140円 〜 395,000円</span></dd>
+          <dt>給与の備考</dt><dd>歩合手当 月平均30,000〜40,000円（本採用時から）。引っ越し手当 上限50,000円（規定エリアへ転居する方）。通勤手当全額支給。昇給（4月）、賞与（6月・12月）。固定残業代なし。試用期間6ヶ月（期間中は月給323,436〜345,001円）。</dd>
+          <dt>仕事内容</dt><dd>インプラント治療全般。1日に2件のインプラントオペがあり、麻酔専門医が静脈内鎮静を行いながらオペを進めます。オペ室には常に4〜5名が入り、複数のアシスタントがつきます。オペは基本的に毎日あります。</dd>
+          <dt>雇用期間</dt><dd>6ヶ月。期間満了後、原則として正職員へ登用します（登用前提の採用）。<br>業務内容・就業場所の変更範囲：変更なし</dd>
+          <dt>勤務時間</dt><dd>9:30〜19:00。休憩60分。インプラントの診療は18:30まで、片付けが早ければ19:00前に終わります。残業 月平均0時間程度。</dd>
+          <dt>休日・休暇</dt><dd>完全週休2日（土曜・日曜）、祝日。年間休日132日。夏季休暇3日・冬季休暇4日（クリニックは8日間休診）、年末年始休暇。有給休暇（平均取得16日・消化率70%）。</dd>
+          <dt>待遇・福利厚生</dt><dd>社会保険（雇用・労災・健康保険・厚生年金）、健康診断費用の一部負担、インフルエンザ・コロナワクチン費用の全額負担、保険歯科治療費の全額負担（本採用者）、保険外治療の割引、引っ越し手当、育児支援、ハラスメント相談窓口、施設内全面禁煙、独自の応援金 200,000円（本採用時）、定年制。</dd>
+          <dt>教育・研修</dt><dd>教育研修制度、講習会費の一部負担。</dd>
+          <dt>応募要件</dt><dd>歯科衛生士免許。インプラントのオペアシスタントの臨床経験2年以上（2年未満の方もご相談ください）。ブランクOK。<br>次の業務ができる方：スケーリング、SRP、歯周ポケット検査（1点法・4点法・6点法）、動揺度検査、SPT・メインテナンス、PMTC・エアフロー、フッ化物塗布、シーラント、PCR、口腔内写真（5枚法）、TBI、生活習慣の指導、歯周外科治療のアシスト、インプラント治療のアシスト、印象採得、レントゲン撮影の準備・補助、インプラント周囲炎の予防・メインテナンス、診療器具の滅菌・消毒・管理、予約管理・受付・会計、カルテの管理・入力補助。</dd>
+          <dt>歓迎要件</dt><dd>ホワイトニング、唾液検査、口腔内写真（9枚法・12枚法）、小児・保護者への指導、矯正中の口腔衛生管理、矯正治療のアシスト、スタッフの指導・育成・マネジメント、診療マニュアルの作成・品質管理ができる方。</dd>
+        </dl>
+        <a class="back" href="#jobs">募集職種の一覧に戻る</a>
+      </div>
+
+      <!-- 歯科助手（契約職員） -->
+      <div class="job-block">
+        <h3 class="job" id="kichijoji-assistant" tabindex="-1"><small>クリニックA</small>歯科助手（契約職員）</h3>
+        <dl class="job-meta">
+          <dt>給与</dt><dd><span class="wage">月給 292,000円 〜 320,000円</span></dd>
+          <dt>給与の備考</dt><dd>通勤手当全額支給。昇給（4月）、賞与（6月・12月）。固定残業代なし。試用期間6ヶ月（期間中は月給280,000円）。</dd>
+          <dt>仕事内容</dt><dd>診療補助業務（一般・矯正・インプラントのアシスタント）と受付補助業務。経験のない分野もイチから指導します。</dd>
+          <dt>雇用期間</dt><dd>6ヶ月。期間満了後、原則として正職員へ登用します（登用前提の採用）。<br>業務内容・就業場所の変更範囲：変更なし</dd>
+          <dt>勤務時間</dt><dd>9:30〜19:45。休憩60分（14:00〜15:00。受付当番の日は昼休みの時間が変わります）。残業 月平均2時間程度。</dd>
+          <dt>休日・休暇</dt><dd>完全週休2日（日曜・平日1日）、祝日。年間休日132日。夏季休暇3日・冬季休暇4日（クリニックは8日間休診）、年末年始休暇。有給休暇（平均取得16日・消化率70%）。</dd>
+          <dt>待遇・福利厚生</dt><dd>社会保険（雇用・労災・健康保険・厚生年金）、健康診断費用の一部負担、インフルエンザ・コロナワクチン費用の全額負担、保険歯科治療費の全額負担（本採用者）、保険外治療の割引（勤続1年後・本人と家族）、育児支援、定年制、ハラスメント相談窓口、施設内全面禁煙。</dd>
+          <dt>教育・研修</dt><dd>研修担当が実技を含めて研修します。教育研修制度、講習会費の一部負担。</dd>
+          <dt>応募要件</dt><dd>無資格可。歯科診療補助の経験1年以上。学歴不問。ブランクOK。</dd>
+          <dt>歓迎要件</dt><dd>経験者優遇。口腔内写真（5枚法）、歯周外科治療・インプラント治療・矯正治療のアシスト、レントゲン撮影の準備・補助、診療器具の滅菌・消毒・管理、予約管理・受付・会計、カルテの管理、スタッフの指導・育成・マネジメント、レセプト業務ができる方。</dd>
+        </dl>
+        <a class="back" href="#jobs">募集職種の一覧に戻る</a>
+      </div>
+
+      <!-- インプラント担当歯科助手（契約職員） -->
+      <div class="job-block">
+        <h3 class="job" id="kichijoji-implant-assistant" tabindex="-1"><small>クリニックA</small>インプラント担当歯科助手（契約職員）</h3>
+        <dl class="job-meta">
+          <dt>給与</dt><dd><span class="wage">月給 255,412円 〜 277,618円</span></dd>
+          <dt>給与の備考</dt><dd>契約歩合 月平均30,000〜40,000円（本採用時から）。通勤手当全額支給。昇給（4月）、賞与（6月・12月）。固定残業代なし。試用期間6ヶ月（期間中は月給247,966〜268,753円）。</dd>
+          <dt>仕事内容</dt><dd>インプラント治療全般のアシスタント。1日に約2件のインプラントオペがあり、サイナスリフトやGBRなどの造骨、患者さまの血液から作るCGFを使った再生療法などのオペにも携わります。麻酔専門医が静脈内鎮静を行いながらオペを進めます。</dd>
+          <dt>雇用期間</dt><dd>6ヶ月。期間満了後、原則として正職員へ登用します（登用前提の採用）。<br>業務内容・就業場所の変更範囲：変更なし</dd>
+          <dt>勤務時間</dt><dd>9:30〜19:00。休憩60分。インプラントの診療は18:30まで、片付けが早ければ19:00前に終わります。時間外 月平均0時間程度。</dd>
+          <dt>休日・休暇</dt><dd>土曜・日曜・祝日。年間休日132日。夏季休暇3日・冬季休暇4日（クリニックは8日間休診）。有給休暇（平均取得16日・消化率70%）。</dd>
+          <dt>待遇・福利厚生</dt><dd>社会保険（雇用・労災・健康保険・厚生年金）、健康診断費用の一部負担、インフルエンザ・コロナワクチン費用の全額負担、保険歯科治療費の全額負担（本採用者）、保険外治療の割引、育児支援、ハラスメント相談窓口、施設内全面禁煙、独自の応援金 100,000円（本採用時）、定年制。</dd>
+          <dt>教育・研修</dt><dd>教育研修制度、講習会費の一部負担。</dd>
+          <dt>応募要件</dt><dd>無資格可。インプラントのオペアシスタントの臨床経験2年以上。口腔内写真（5枚法）、歯周外科治療のアシスト、インプラント治療のアシスト、レントゲン撮影の準備・補助、診療器具の滅菌・消毒・管理ができる方。ブランクOK。</dd>
+          <dt>歓迎要件</dt><dd>経験者優遇。矯正治療のアシストができる方。</dd>
+        </dl>
+        <a class="back" href="#jobs">募集職種の一覧に戻る</a>
+      </div>
+
+      <!-- 医療事務・受付（契約職員） -->
+      <div class="job-block">
+        <h3 class="job" id="kichijoji-reception" tabindex="-1"><small>クリニックA</small>医療事務・受付（契約職員）</h3>
+        <dl class="job-meta">
+          <dt>給与</dt><dd><span class="wage">月給 283,000円 〜 300,000円</span></dd>
+          <dt>給与の備考</dt><dd>通勤手当全額支給。昇給（年1回・4月）、賞与（年2回・6月・12月）。固定残業代なし。試用期間6ヶ月（期間中は月給257,000円）。</dd>
+          <dt>仕事内容</dt><dd>受付業務。会計は自動精算機（5階・3階に設置）、患者さまの呼び出しは自動音声です。クリニックの顔として患者さまのお名前を覚え、ていねいにコミュニケーションをとっていただきます。</dd>
+          <dt>雇用期間</dt><dd>6ヶ月。期間満了後、原則として正職員へ登用します（登用前提の採用）。<br>業務内容・就業場所の変更範囲：変更なし</dd>
+          <dt>勤務時間</dt><dd>9:30〜19:45。休憩60分（14:00〜15:00。受付当番の日は昼休みの時間が変わります）。月1回のレセプト日は20:30頃まで。残業 実績2時間程度。</dd>
+          <dt>休日・休暇</dt><dd>完全週休2日（日曜・平日1日）、祝祭日。年間休日132日。夏季休暇3日・冬季休暇4日（クリニックは8日間休診）、年末年始休暇。有給休暇（実績 平均16日）。</dd>
+          <dt>待遇・福利厚生</dt><dd>社会保険（雇用・労災・健康保険・厚生年金）、育児支援、ハラスメント相談窓口、健康診断費用の一部負担、インフルエンザ・コロナワクチン費用の全額負担、保険歯科治療費の全額負担（本採用者）、保険外治療の割引、施設内全面禁煙、定年制。</dd>
+          <dt>教育・研修</dt><dd>研修担当が実技を含めて研修します。教育研修制度、資格取得支援。</dd>
+          <dt>応募要件</dt><dd>無資格可。未経験の方、新卒の方、ブランクのある方も歓迎します。</dd>
+          <dt>歓迎要件</dt><dd>歯科助手または歯科受付の経験がある方。</dd>
+        </dl>
+        <a class="back" href="#jobs">募集職種の一覧に戻る</a>
+      </div>
+
+      <!-- 歯科技工士（契約職員） -->
+      <div class="job-block">
+        <h3 class="job" id="kichijoji-technician" tabindex="-1"><small>クリニックA</small>歯科技工士（契約職員）</h3>
+        <dl class="job-meta">
+          <dt>給与</dt><dd><span class="wage">月給 346,640円 〜</span></dd>
+          <dt>給与の備考</dt><dd>引っ越し手当 上限50,000円（本採用時・規定の6市区へ転居する方）。通勤手当全額支給。昇給（年1回・4月）、賞与（年2回・6月・12月）。固定残業代なし。試用期間6ヶ月（期間中は月給334,687円）。</dd>
+          <dt>仕事内容</dt><dd>TEK・プロビ（仮歯）の作製、ナイトガード・ホワイトニングトレー・マウスピースの作製、シェードの確認、技工所との連絡など。外注が中心のため、補助的な技工が主になります。技工室ではプレートの作製も行い、プロビは患者さまのもとで形態を確認します。矯正の技工（床矯正装置が多い）もあります。</dd>
+          <dt>雇用期間</dt><dd>6ヶ月。期間満了後、原則として正職員へ登用します（登用前提の採用）。<br>業務内容・就業場所の変更範囲：変更なし</dd>
+          <dt>勤務時間</dt><dd>9:30〜19:45。休憩60分（14:00〜15:00）。19:45には必ず業務を終えます。残業 月平均2時間程度。</dd>
+          <dt>休日・休暇</dt><dd>完全週休2日（日曜・平日1日）、祝日。年間休日132日。夏季休暇3日・冬季休暇4日（クリニックは8日間休診）、年末年始休暇。有給休暇（平均取得16日・取得率70%）。</dd>
+          <dt>待遇・福利厚生</dt><dd>社会保険（雇用・労災・健康保険・厚生年金）、施設内全面禁煙、健康診断費用の一部負担、インフルエンザ・コロナワクチン費用の全額負担、保険歯科治療費の全額負担（本採用後）、保険外治療の割引、育児支援、ハラスメント相談窓口、定年制。</dd>
+          <dt>教育・研修</dt><dd>教育研修制度、講習会費の一部負担。</dd>
+          <dt>応募要件</dt><dd>歯科技工士。実務経験2年以上。ブランクOK。TEKの作成・調整・装着、マウスガード・スプリントの製作、石膏模型の製作、ワックスアップ、研磨・仕上げができる方。</dd>
+          <dt>歓迎要件</dt><dd>経験者優遇。矯正装置の製作、人工歯排列、矯正技工の経験がある方。</dd>
+        </dl>
+        <a class="back" href="#jobs">募集職種の一覧に戻る</a>
+      </div>
+
+      <!-- 歯科技工士（パート） -->
+      <div class="job-block">
+        <h3 class="job" id="kichijoji-technician-part" tabindex="-1"><small>クリニックA</small>歯科技工士（パート・アルバイト）</h3>
+        <dl class="job-meta">
+          <dt>給与</dt><dd><span class="wage">時給 1,600円（平日）／1,800円（土曜）</span></dd>
+          <dt>給与の備考</dt><dd>交通費全額支給。昇給あり。試用期間6ヶ月（条件の変更なし）。</dd>
+          <dt>仕事内容</dt><dd>TEK・プロビ（仮歯）、ナイトガード、ホワイトニングトレー、マウスピースの作製、シェードの確認、外部の技工所との連絡など。プレート系・TEK・プロビ以外は外注のため、補助的な技工が中心です。</dd>
+          <dt>雇用期間</dt><dd>期間の定めなし。</dd>
+          <dt>勤務時間</dt><dd>①9:30〜14:00　②15:00〜19:30　③9:30〜19:30　ほか応相談。休憩は①②なし、③60分。残業 月2時間程度。</dd>
+          <dt>休日・休暇</dt><dd>日曜・祝祭日。週1日から勤務できます（平日のみ・土曜のみも可）。有給休暇（消化率70%）。</dd>
+          <dt>待遇・福利厚生</dt><dd>労災保険、ハラスメント相談窓口、社員登用あり、副業OK、扶養控除内の勤務の考慮、施設内全面禁煙。</dd>
+          <dt>教育・研修</dt><dd>教育研修制度。</dd>
+          <dt>応募要件</dt><dd>歯科技工士。実務経験2年以上。ブランクOK。TEKの作成・調整・装着、マウスガード・スプリントの製作、石膏模型の製作、研磨・仕上げができる方。</dd>
+          <dt>歓迎要件</dt><dd>経験者優遇。シェードテイキングに立ち会った経験がある方。</dd>
+        </dl>
+        <a class="back" href="#jobs">募集職種の一覧に戻る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. 三鷹 募集要項 -->
+  <section class="tint" id="mitaka">
+    <div class="wrap">
+      <h2 class="sec">クリニックB 募集要項</h2>
+      <div class="common">
+        <dl>
+          <dt>勤務地</dt><dd>東京都三鷹市井の頭5-10-23 ロイヤルキャビンマルナカ1階</dd>
+          <dt>アクセス</dt><dd>「吉祥寺駅」徒歩10分（公園口から丸井の横を井の頭公園方面へまっすぐ。ファミリーマートの斜め前）、京王井の頭線「井の頭公園駅」徒歩10分。</dd>
+          <dt>選考</dt><dd>応募から内定までは平均1週間〜1ヶ月です。見学もできます。</dd>
+        </dl>
+      </div>
+
+      <div class="job-block">
+        <h3 class="job" id="mitaka-hygienist" tabindex="-1"><small>クリニックB</small>歯科衛生士（契約職員）</h3>
+        <dl class="job-meta">
+          <dt>給与</dt><dd><span class="wage">月給 273,923円 〜 320,000円</span></dd>
+          <dt>給与の備考</dt><dd>歩合手当 月平均3〜4万円（2025年実績・本採用時から）。引っ越し手当 50,000円まで（本採用者・規定の6市区へ転居する方）。交通費全額支給。昇給（4月）、賞与（6月・12月）。固定残業代なし。試用期間6ヶ月（期間中は給与265,931円）。</dd>
+          <dt>仕事内容</dt><dd>歯科衛生士業務が中心です（スケーリング、SRP、歯周検査など）。矯正治療の歯科衛生士業務は結紮が中心で、経験がなくてもイチから指導します。土曜日はお子さまの患者さまが多く、シーラントやクリーニングが中心。平日は成人の患者さまが中心で、スケーリング・SRPを行います。小児矯正の先生のサポートもあります。保険診療が中心で、自費診療は審美治療と小児矯正です。<br>新卒の方は、アシスタントから始め、口腔内写真・レントゲン、スケーリング・ホワイトニングの練習を経て、半年ほどで段階的に患者さまの治療を担当します。</dd>
+          <dt>雇用期間</dt><dd>6ヶ月。期間満了後、原則として正職員へ登用します（登用前提の採用）。<br>業務内容の変更範囲：なし／就業場所の変更範囲：あり（法人内の別の施設へ異動の可能性あり）</dd>
+          <dt>勤務時間</dt><dd>9:30〜14:00／15:00〜19:30。休憩60分（14:00〜15:00）。残業 月2時間程度。</dd>
+          <dt>休日・休暇</dt><dd>週休2日（木曜・日曜）、祝祭日。年間休日132日。夏季休暇3日・冬季休暇4日（8日間休み）。祝日の振替診療なし。家庭の都合による休みもとれます。有給休暇（平均取得14日・消化率ほぼ100%）。</dd>
+          <dt>待遇・福利厚生</dt><dd>社会保険（雇用・労災・健康保険・厚生年金）、健康診断費用の一部負担、インフルエンザ・コロナワクチン費用の全額負担、保険歯科治療費の全額負担（本採用者）、保険外治療の割引（勤続1年後）、引っ越し手当。</dd>
+          <dt>教育・研修</dt><dd>研修担当が実技を含めて研修します。セミナー参加費の補助、講習会費の一部負担。</dd>
+          <dt>応募要件</dt><dd>歯科衛生士免許。未経験の方、新卒の方も歓迎します。学歴不問。服装自由。</dd>
+          <dt>歓迎要件</dt><dd>スケーリング、SRP、歯周ポケット検査（1点法・4点法・6点法）、動揺度検査、SPT・メインテナンス、ホワイトニング、PMTC・エアフロー、フッ化物歯面塗布、シーラント、PCR、唾液検査、口腔内写真（5枚法・9枚法）、TBI、食生活・生活習慣の指導、小児・保護者への指導、高齢者・介護者への口腔ケア指導、矯正治療中の口腔衛生管理・指導、矯正治療のアシスト、印象採得、レントゲン撮影の準備・補助、診療器具の滅菌・消毒・管理、予約管理・受付・会計、カルテの管理・入力補助、スタッフの指導・育成・マネジメント、診療マニュアルの作成・品質管理、レセプト業務、石膏模型の製作ができる方。</dd>
+        </dl>
+        <a class="back" href="#jobs">募集職種の一覧に戻る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. 応募の流れ -->
+  <section id="flow">
+    <div class="wrap">
+      <h2 class="sec">応募の流れ</h2>
+      <ol class="flow">
+        <li><span class="n">01</span><br><strong>応募</strong><br>下の問い合わせフォーム、またはお電話でご連絡ください。</li>
+        <li><span class="n">02</span><br><strong>面接日程の調整</strong><br>担当者から連絡し、面接の日程を決めます。</li>
+        <li><span class="n">03</span><br><strong>面接</strong><br>履歴書（写真添付）をお持ちください。見学もご相談いただけます。</li>
+        <li><span class="n">04</span><br><strong>採用決定のご連絡</strong><br>結果と入職までの流れをご案内します。</li>
+        <li><span class="n">05</span><br><strong>入職手続き</strong><br>在職中の方は、入職日をご相談ください。</li>
+      </ol>
+      <p class="note" style="margin-top:24px;">応募から内定までは平均1週間〜1ヶ月です。</p>
+    </div>
+  </section>
+
+  <!-- 8. 医院概要 -->
+  <section class="tint" id="about">
+    <div class="wrap">
+      <h2 class="sec">医院概要</h2>
+      <div class="about-grid">
+        <div>
+          <h3>クリニックA</h3>
+          <dl>
+            <dt>設立</dt><dd>2002年10月</dd>
+            <dt>院長</dt><dd>（院長名）</dd>
+            <dt>住所</dt><dd>東京都武蔵野市吉祥寺本町1-4-18 ジョージフォーラムビル5階・3階（5階受付）</dd>
+            <dt>診療時間</dt><dd>10:00〜14:00／15:00〜19:00<br>休診日：日曜・祝祭日</dd>
+            <dt>スタッフ</dt><dd>歯科医師 常勤5名・非常勤（矯正）6名・非常勤（麻酔）2名、歯科衛生士 常勤10名・非常勤1名、歯科技工士 常勤1名、歯科助手・受付 常勤12名、洗い場・清掃 非常勤2名</dd>
+            <dt>患者数</dt><dd>1日平均100〜120名</dd>
+            <dt>設備</dt><dd>ユニット12台、技工室、コンサルティングルーム3室、デジタルレントゲン、CT、口腔内スキャナー（トリオス・iTero）、マイクロスコープ、口腔内写真、笑気吸入鎮静、高周波電気メス</dd>
+            <dt>電話</dt><dd>0120-203-640</dd>
+          </dl>
+          <iframe title="クリニックAの地図" loading="lazy" src="https://maps.google.com/maps?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%AD%A6%E8%94%B5%E9%87%8E%E5%B8%82%E5%90%89%E7%A5%A5%E5%AF%BA%E6%9C%AC%E7%94%BA1-4-18&amp;output=embed"></iframe>
+        </div>
+        <div>
+          <h3>クリニックB</h3>
+          <dl>
+            <dt>設立</dt><dd>2018年6月</dd>
+            <dt>院長</dt><dd>（院長名）</dd>
+            <dt>住所</dt><dd>東京都三鷹市井の頭5-10-23 ロイヤルキャビンマルナカ1階</dd>
+            <dt>診療時間</dt><dd>9:30〜14:00／15:00〜19:00（月・火・水・金・土） <span class="todo">【要確認：求人サイトでは9:35開始】</span><br>休診日：木曜・日曜・祝日</dd>
+            <dt>スタッフ</dt><dd>歯科医師 1名（院長）・非常勤（矯正）3名、歯科衛生士 3名、歯科助手・受付 3名</dd>
+            <dt>患者さま</dt><dd>成人50%・小児50%</dd>
+            <dt>設備</dt><dd>ユニット6台、CT、デジタルパノラマ、セファロ、デンタルレントゲン、口腔内写真、オートクレーブ、キッズルーム</dd>
+            <dt>電話</dt><dd>0120-970-967</dd>
+          </dl>
+          <iframe title="クリニックBの地図" loading="lazy" src="https://maps.google.com/maps?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%89%E9%B7%B9%E5%B8%82%E4%BA%95%E3%81%AE%E9%A0%AD5-10-23&amp;output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. 問い合わせフォーム -->
+  <section id="apply">
+    <div class="wrap">
+      <h2 class="sec">応募・見学の問い合わせ</h2>
+      <p>フォームからのお問い合わせのほか、お電話でもご応募いただけます（吉祥寺 0120-203-640／三鷹 0120-970-967）。</p>
+      <div class="notice" id="notice" role="status" aria-live="polite"></div>
+      <form class="apply" id="applyForm" novalidate>
+        <div>
+          <label for="job">応募する職種<span class="req">必須</span></label>
+          <select id="job" name="job" required>
+            <option value="">選んでください</option>
+            <optgroup label="クリニックA">
+              <option>吉祥寺｜歯科医師（契約職員）</option>
+              <option>吉祥寺｜一般歯科医師（パート・アルバイト）</option>
+              <option>吉祥寺｜矯正歯科医師（パート・アルバイト）</option>
+              <option>吉祥寺｜歯科衛生士（契約職員）</option>
+              <option>吉祥寺｜インプラント担当衛生士（契約職員）</option>
+              <option>吉祥寺｜歯科助手（契約職員）</option>
+              <option>吉祥寺｜インプラント担当歯科助手（契約職員）</option>
+              <option>吉祥寺｜医療事務・受付（契約職員）</option>
+              <option>吉祥寺｜歯科技工士（契約職員）</option>
+              <option>吉祥寺｜歯科技工士（パート・アルバイト）</option>
+            </optgroup>
+            <optgroup label="クリニックB">
+              <option>三鷹｜歯科衛生士（契約職員）</option>
+            </optgroup>
+            <option>見学のみ・相談したい</option>
+          </select>
+        </div>
+        <div>
+          <label for="name">お名前<span class="req">必須</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="kana">フリガナ<span class="req">必須</span></label>
+          <input id="kana" name="kana" type="text" required>
+        </div>
+        <div>
+          <label for="tel">電話番号<span class="req">必須</span></label>
+          <input id="tel" name="tel" type="tel" autocomplete="tel" required>
+        </div>
+        <div>
+          <label for="mail">メールアドレス<span class="req">必須</span></label>
+          <input id="mail" name="mail" type="email" autocomplete="email" required>
+        </div>
+        <div>
+          <label for="message">ご質問・ご希望など</label>
+          <textarea id="message" name="message" placeholder="見学の希望日、入職できる時期など"></textarea>
+        </div>
+        <p class="agree">お送りいただいた個人情報は、採用に関するご連絡の目的にのみ利用します。目的以外には利用せず、適切に管理します。</p>
+        <div>
+          <button class="btn" type="submit">この内容で問い合わせる</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>医療法人</p>
+    <p>クリニックA：東京都武蔵野市吉祥寺本町1-4-18 ／ クリニックB：東京都三鷹市井の頭5-10-23</p>
+    <p>© 医療法人 All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script>
+  // 問い合わせ先メールアドレス（後で設定します。空のままだと送信は行わず、案内を表示します）
+  const CONTACT_TO = "";
+
+  const form = document.getElementById("applyForm");
+  const notice = document.getElementById("notice");
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    notice.className = "notice show";
+    if (!form.reportValidity()) {
+      notice.textContent = "未入力の必須項目があります。ご確認ください。";
+      return;
+    }
+    if (!CONTACT_TO) {
+      notice.textContent = "送信先の設定中です。お急ぎの場合はお電話（吉祥寺 0120-203-640／三鷹 0120-970-967）でご連絡ください。";
+      return;
+    }
+    const data = new FormData(form);
+    const lines = [...data.entries()].map(([k, v]) => `${k}: ${v}`).join("\n");
+    location.href = `mailto:${CONTACT_TO}?subject=${encodeURIComponent("採用応募（HPより）")}&body=${encodeURIComponent(lines)}`;
+  });
+
+  // 職種一覧から移動したとき、見出しにフォーカスを移す（読み上げソフト向け）
+  document.querySelectorAll('.job-links a[href^="#"]').forEach((a) => {
+    a.addEventListener("click", () => {
+      const t = document.querySelector(a.getAttribute("href"));
+      if (t) setTimeout(() => t.focus({ preventScroll: true }), 400);
+    });
+  });
+</script>
+</body>
+</html>
