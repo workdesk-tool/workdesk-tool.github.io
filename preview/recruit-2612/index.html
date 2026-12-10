@@ -109,9 +109,17 @@
   .clinic-map iframe { width: 100%; aspect-ratio: 4 / 3; border: 0; display: block; }
   .map-info { font-size: 14px; margin: 10px 0 0; }
   .gallery-title { font-size: 16px; margin: 36px 0 12px; }
-  .gallery { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
-  .gallery img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: var(--tint); }
-
+  .slider { position: relative; }
+  .gallery-title .g-note { display: block; font-size: 13px; font-weight: 400; color: var(--sub); margin-top: 4px; }
+  .gallery { list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
+  .gallery::-webkit-scrollbar { display: none; }
+  .gallery li { flex: 0 0 calc((100% - 16px) / 3); scroll-snap-align: start; }
+  .gallery img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: var(--tint); display: block; }
+  .slider-nav { display: flex; align-items: center; justify-content: center; gap: 20px; margin-top: 12px; }
+  .slider-nav button { width: 44px; height: 44px; border: 1px solid var(--ink); background: #fff; color: var(--ink); font-size: 24px; line-height: 1; cursor: pointer; border-radius: 50%; }
+  .slider-nav button:hover { background: var(--ink); color: #fff; }
+  .slider-nav button:disabled { opacity: .3; cursor: default; background: #fff; color: var(--ink); }
+  .slider-nav .count { font-size: 14px; min-width: 64px; text-align: center; color: var(--sub); }
   /* env */
   .env-list { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 48px; margin: 0; padding: 0; list-style: none; }
   .env-list li { border-top: 1px solid var(--line); padding-top: 16px; }
@@ -185,7 +193,7 @@
     .hero h1 { font-size: 40px; }
     .hero-photo { margin-top: 40px; }
     .clinic-top { grid-template-columns: 1fr; gap: 24px; }
-    .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+    .gallery li { flex-basis: 86%; }
     h2.sec { font-size: 24px; }
     .job-directory, .env-list, .about-grid, .flow { grid-template-columns: 1fr; gap: 32px; }
     .common { padding: 20px; }
@@ -299,8 +307,9 @@
             <p class="map-info">東京都武蔵野市吉祥寺本町1-4-18 ジョージフォーラムビル5階・3階（5階受付）<br>吉祥寺駅 北口に隣接／電話 0120-203-640<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%90%89%E7%A5%A5%E5%AF%BA%E3%82%BB%E3%83%B3%E3%83%88%E3%83%A9%E3%83%AB%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%AD%A6%E8%94%B5%E9%87%8E%E5%B8%82%E5%90%89%E7%A5%A5%E5%AF%BA%E6%9C%AC%E7%94%BA1-4-18" target="_blank" rel="noopener">Googleマップで見る</a></p>
           </div>
         </div>
-        <h4 class="gallery-title">院内・スタッフの写真（63枚）</h4>
-        <ul class="gallery">
+        <h4 class="gallery-title">院内・スタッフの写真<span class="g-note">全63枚。矢印か横スワイプで送れます</span></h4>
+        <div class="slider" role="region" aria-roledescription="スライド" aria-label="院内・スタッフの写真（63枚・左右に送って見られます）">
+          <ul class="gallery" tabindex="0">
             <li><img src="img/kichijoji/01.jpg" loading="lazy" alt="吉祥寺セントラルクリニックの写真1枚目" width="300" height="200"></li>
             <li><img src="img/kichijoji/02.jpg" loading="lazy" alt="吉祥寺セントラルクリニックの写真2枚目" width="300" height="200"></li>
             <li><img src="img/kichijoji/03.jpg" loading="lazy" alt="吉祥寺セントラルクリニックの写真3枚目" width="300" height="200"></li>
@@ -365,6 +374,8 @@
             <li><img src="img/kichijoji/62.jpg" loading="lazy" alt="吉祥寺セントラルクリニックの写真62枚目" width="300" height="200"></li>
             <li><img src="img/kichijoji/63.jpg" loading="lazy" alt="吉祥寺セントラルクリニックの写真63枚目" width="300" height="200"></li>
         </ul>
+          <div class="slider-nav"><button type="button" class="prev" aria-label="前の写真">‹</button><span class="count" aria-live="polite">1 / 0</span><button type="button" class="next" aria-label="次の写真">›</button></div>
+        </div>
       </div>
 
       <div class="clinic" id="clinic-mitaka">
@@ -381,8 +392,9 @@
             <p class="map-info">東京都三鷹市井の頭5-10-23 ロイヤルキャビンマルナカ1階<br>吉祥寺駅・井の頭公園駅から徒歩10分／電話 0120-970-967<br><a href="https://www.google.com/maps/search/?api=1&amp;query=%E4%B8%89%E9%B7%B9%E5%85%AC%E5%9C%92%E9%80%9A%E3%82%8A%E6%AD%AF%E7%A7%91%E3%83%BB%E5%B0%8F%E5%85%90%E6%AD%AF%E7%A7%91%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%89%E9%B7%B9%E5%B8%82%E4%BA%95%E3%81%AE%E9%A0%AD5-10-23" target="_blank" rel="noopener">Googleマップで見る</a></p>
           </div>
         </div>
-        <h4 class="gallery-title">院内・スタッフの写真（27枚）</h4>
-        <ul class="gallery">
+        <h4 class="gallery-title">院内・スタッフの写真<span class="g-note">全27枚。矢印か横スワイプで送れます</span></h4>
+        <div class="slider" role="region" aria-roledescription="スライド" aria-label="院内・スタッフの写真（27枚・左右に送って見られます）">
+          <ul class="gallery" tabindex="0">
             <li><img src="img/mitaka/01.jpg" loading="lazy" alt="三鷹公園通り歯科・小児歯科の写真1枚目" width="300" height="200"></li>
             <li><img src="img/mitaka/02.jpg" loading="lazy" alt="三鷹公園通り歯科・小児歯科の写真2枚目" width="300" height="200"></li>
             <li><img src="img/mitaka/03.jpg" loading="lazy" alt="三鷹公園通り歯科・小児歯科の写真3枚目" width="300" height="200"></li>
@@ -411,6 +423,8 @@
             <li><img src="img/mitaka/26.jpg" loading="lazy" alt="三鷹公園通り歯科・小児歯科の写真26枚目" width="300" height="200"></li>
             <li><img src="img/mitaka/27.jpg" loading="lazy" alt="三鷹公園通り歯科・小児歯科の写真27枚目" width="300" height="200"></li>
         </ul>
+          <div class="slider-nav"><button type="button" class="prev" aria-label="前の写真">‹</button><span class="count" aria-live="polite">1 / 0</span><button type="button" class="next" aria-label="次の写真">›</button></div>
+        </div>
       </div>
     </div>
   </section>
@@ -772,8 +786,8 @@
 </footer>
 
 <script>
-  // 問い合わせ先メールアドレス（後で設定します。空のままだと送信は行わず、案内を表示します）
-  const CONTACT_TO = "";
+  // 問い合わせ先メールアドレス（送信ボタンで応募者のメールアプリが開き、この宛先に入力内容が入る）
+  const CONTACT_TO = "koshuukai.ad@gmail.com";
 
   const form = document.getElementById("applyForm");
   const notice = document.getElementById("notice");
@@ -799,6 +813,26 @@
       const t = document.querySelector(a.getAttribute("href"));
       if (t) setTimeout(() => t.focus({ preventScroll: true }), 400);
     });
+  });
+  // 写真スライド
+  document.querySelectorAll(".slider").forEach((sl) => {
+    const ul = sl.querySelector(".gallery");
+    const items = ul.querySelectorAll("li");
+    const prev = sl.querySelector(".prev"), next = sl.querySelector(".next"), count = sl.querySelector(".count");
+    const step = () => items[0].getBoundingClientRect().width + 8;
+    const update = () => {
+      const i = Math.round(ul.scrollLeft / step());
+      const perView = Math.max(1, Math.round(ul.clientWidth / step()));
+      count.textContent = `${Math.min(i + 1, items.length)} / ${items.length}`;
+      prev.disabled = ul.scrollLeft <= 2;
+      next.disabled = ul.scrollLeft + ul.clientWidth >= ul.scrollWidth - 2;
+    };
+    prev.addEventListener("click", () => ul.scrollBy({ left: -step() * Math.max(1, Math.round(ul.clientWidth / step())), behavior: "smooth" }));
+    next.addEventListener("click", () => ul.scrollBy({ left: step() * Math.max(1, Math.round(ul.clientWidth / step())), behavior: "smooth" }));
+    ul.addEventListener("scroll", () => requestAnimationFrame(update), { passive: true });
+    ul.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") { e.preventDefault(); next.click(); } if (e.key === "ArrowLeft") { e.preventDefault(); prev.click(); } });
+    window.addEventListener("resize", update);
+    update();
   });
 </script>
 </body>
