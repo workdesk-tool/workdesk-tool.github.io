@@ -1,4 +1,12 @@
 
+.zh-ig-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;max-width:1100px;margin:0 auto;}
+.zh-ig-item{display:block;aspect-ratio:1/1;overflow:hidden;background:#eee;}
+.zh-ig-item img{width:100%;height:100%;object-fit:cover;display:block;}
+a.btn01:has(img[src*="btn_insta"]){display:none!important;}
+.zh-ext-note{text-align:center;margin:24px auto;}
+.zh-ext{display:inline-block;padding:12px 28px;border:1px solid currentColor;text-decoration:none;font-size:15px;line-height:1.4;}
+@media (max-width:768px){.zh-ig-grid{grid-template-columns:repeat(3,1fr);gap:4px;}}
+
 html:lang(zh-CN) body{font-family:"Noto Sans JP","zh-sans","Microsoft YaHei","PingFang SC",sans-serif;font-feature-settings:normal;}
 html:lang(zh-CN) *{font-kerning:normal;}
 html:lang(zh-CN) p,html:lang(zh-CN) li,html:lang(zh-CN) td,html:lang(zh-CN) dd{line-break:strict;word-break:normal;overflow-wrap:anywhere;}
