@@ -1,0 +1,18 @@
+<svg id="arw03.svg" xmlns="http://www.w3.org/2000/svg" width="14" height="20.47" viewBox="0 0 14 20.47">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #333;
+        stroke-width: 1px;
+        fill-rule: evenodd;
+      }
+
+      .cls-2 {
+        fill: #333;
+      }
+    </style>
+  </defs>
+  <path id="長方形_1008" data-name="長方形 1008" class="cls-1" d="M1329.99,1832.7l-6.49,8.28-6.49-8.28" transform="translate(-1316.5 -1821)"/>
+  <rect id="長方形_1007" data-name="長方形 1007" class="cls-2" x="6.5" width="1" height="20"/>
+</svg>

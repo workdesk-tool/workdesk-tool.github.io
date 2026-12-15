@@ -1,0 +1,21 @@
+<svg id="arw02.svg" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #504845;
+      }
+
+      .cls-1, .cls-2 {
+        fill-rule: evenodd;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #fff;
+        stroke-width: 1px;
+      }
+    </style>
+  </defs>
+  <path id="長方形_1140" data-name="長方形 1140" class="cls-1" d="M726.99,12645H755v28H726.99v-28Z" transform="translate(-727 -12645)"/>
+  <path id="長方形_1035" data-name="長方形 1035" class="cls-2" d="M738.136,12651.5l7.362,7.3-7.362,7.4" transform="translate(-727 -12645)"/>
+</svg>

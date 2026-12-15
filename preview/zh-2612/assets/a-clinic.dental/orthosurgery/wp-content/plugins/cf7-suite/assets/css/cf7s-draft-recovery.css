@@ -1,0 +1,16 @@
+/* 通信断後に復元した入力内容の案内 */
+.wpcf7 form .cf7s-draft-notice {
+	margin: 0 0 14px;
+	padding: 10px 12px;
+	border-left: 3px solid #dba617;
+	background: #fcf9e8;
+	color: #50575e;
+	font-size: 14px;
+	line-height: 1.6;
+}
+
+.wpcf7 form[aria-busy="true"] button[type="submit"],
+.wpcf7 form[aria-busy="true"] input[type="submit"] {
+	cursor: wait;
+	opacity: 0.65;
+}

@@ -1,0 +1,30 @@
+<svg id="page_top_sp.svg" xmlns="http://www.w3.org/2000/svg" width="150" height="120" viewBox="0 0 150 120">
+  <defs>
+    <style>
+      .cls-1, .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-1 {
+        fill-opacity: 0.01;
+      }
+
+      .cls-2 {
+        fill: #4a4a4a;
+      }
+
+      .cls-4 {
+        fill: none;
+        stroke: #4a4a4a;
+        stroke-width: 4px;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <rect id="bg_消さない" data-name="bg※消さない" class="cls-1" width="150" height="120"/>
+  <circle id="楕円形_3" data-name="楕円形 3" class="cls-2" cx="75" cy="60" r="60"/>
+  <circle id="_内枠_線の時使用" data-name="※内枠_線の時使用" class="cls-3" cx="75" cy="60" r="58"/>
+  <g id="pagetop">
+    <path id="長方形_536" data-name="長方形 536" class="cls-4" d="M767,1631.14L792,1606l24.992,25.14" transform="translate(-716 -1560)"/>
+  </g>
+</svg>

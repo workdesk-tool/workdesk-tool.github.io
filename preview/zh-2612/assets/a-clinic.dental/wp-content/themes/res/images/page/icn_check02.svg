@@ -1,0 +1,16 @@
+<svg id="icn_checl01.svg" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #96794a;
+      }
+
+      .cls-2 {
+        fill: #fff;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <rect id="長方形_1" data-name="長方形 1" class="cls-1" width="20" height="20"/>
+  <path id="svg" class="cls-2" d="M397.911,1634.67l-4.321-4.32,1.3-1.31,3.023,3.03,6.7-6.7,1.3,1.3Z" transform="translate(-390 -1620)"/>
+</svg>

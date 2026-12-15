@@ -1,0 +1,17 @@
+<svg id="arw01.svg" xmlns="http://www.w3.org/2000/svg" width="19.32" height="19.312" viewBox="0 0 19.32 19.312">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke: #fff;
+        stroke-width: 1px;
+      }
+
+      .cls-2 {
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <circle id="楕円形_1034" data-name="楕円形 1034" class="cls-1" cx="9.66" cy="9.656" r="9.16"/>
+  <path id="長方形_1035" data-name="長方形 1035" class="cls-2" d="M1845.07,56.127l3.76,3.765-3.76,3.762" transform="translate(-1836.34 -50.344)"/>
+</svg>

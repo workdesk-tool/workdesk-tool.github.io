@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #96794a;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <path id="deco__case02.svg" class="cls-1" d="M1580,1743h-40l40-40v40Z" transform="translate(-1540 -1703)"/>
+</svg>

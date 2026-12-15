@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="100" viewBox="0 0 320 100">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ebe6d5;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <path id="deco01.svg" class="cls-1" d="M459.99,13619h300l20,50-20,50h-300v-100Z" transform="translate(-460 -13619)"/>
+</svg>

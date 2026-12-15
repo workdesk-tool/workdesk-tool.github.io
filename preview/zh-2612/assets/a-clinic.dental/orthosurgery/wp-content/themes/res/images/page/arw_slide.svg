@@ -1,0 +1,11 @@
+<svg id="arw_clinic01.svg" xmlns="http://www.w3.org/2000/svg" width="30" height="54" viewBox="0 0 30 54">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #333;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <path id="Arrow_20_1" data-name="Arrow 20 1" class="cls-1" d="M418.828,6711a3.122,3.122,0,0,0,2.24-.94,3.2,3.2,0,0,0,0-4.5l-21.414-21.55,21.415-21.57a3.206,3.206,0,0,0,0-4.51,3.155,3.155,0,0,0-4.474,0l-23.655,23.83a3.2,3.2,0,0,0,0,4.51l23.655,23.8A3.149,3.149,0,0,0,418.828,6711Z" transform="translate(-392 -6657)"/>
+</svg>

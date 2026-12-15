@@ -1,0 +1,23 @@
+<svg id="arw_movie.svg" xmlns="http://www.w3.org/2000/svg" width="61" height="61" viewBox="0 0 61 61">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        stroke-width: 1px;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #504845;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-width: 2px;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <circle id="楕円形_686" data-name="楕円形 686" class="cls-1" cx="30.5" cy="30.5" r="30"/>
+  <path id="長方形_726" data-name="長方形 726" class="cls-2" d="M244.348,17908.2l-11.215-11.2,11.215-11.2" transform="translate(-209.5 -17866.5)"/>
+</svg>

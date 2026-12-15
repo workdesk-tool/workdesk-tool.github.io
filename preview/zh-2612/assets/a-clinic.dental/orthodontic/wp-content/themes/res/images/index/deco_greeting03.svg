@@ -1,0 +1,11 @@
+<svg id="deco_greeting03.svg" xmlns="http://www.w3.org/2000/svg" width="30" height="150" viewBox="0 0 30 150">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <path id="長方形_532" data-name="長方形 532" class="cls-1" d="M869,8051v1h30V7902H869v1h29v148H869Z" transform="translate(-869 -7902)"/>
+</svg>

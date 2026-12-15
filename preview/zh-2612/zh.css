@@ -1,0 +1,16 @@
+
+html:lang(zh-CN) body{font-family:"Noto Sans JP","zh-sans","Microsoft YaHei","PingFang SC",sans-serif;font-feature-settings:normal;}
+html:lang(zh-CN) *{font-kerning:normal;}
+html:lang(zh-CN) p,html:lang(zh-CN) li,html:lang(zh-CN) td,html:lang(zh-CN) dd{line-break:strict;word-break:normal;overflow-wrap:anywhere;}
+html:lang(zh-CN) h1,html:lang(zh-CN) h2,html:lang(zh-CN) h3,html:lang(zh-CN) h4{font-feature-settings:normal;line-break:strict;}
+
+@media (max-width:768px){
+html:lang(zh-CN) .ttl01.shi{font-size:min(4.9vw,19px)!important;line-height:1.5;left:3.5vw!important;}
+html:lang(zh-CN) .ttl01.shi .deco01{font-size:min(6.4vw,25px)!important;}
+html:lang(zh-CN) .ttl02.shi.fz56{font-size:min(3.8vw,15px)!important;white-space:nowrap;left:3vw!important;}
+html:lang(zh-CN) .ttl02.shi.fz56 span{font-size:inherit!important;letter-spacing:0!important;}
+html:lang(zh-CN) h2.ttl .txt01{padding-left:3vw!important;}
+html:lang(zh-CN) h2.ttl .txt01 span{font-size:5.4vw!important;}
+html:lang(zh-CN) h2.ttl .txt02{padding-left:3vw!important;font-size:4vw!important;}
+html:lang(zh-CN) h2.ttl .txt02 .fz60{font-size:5vw!important;padding-left:0!important;}
+}

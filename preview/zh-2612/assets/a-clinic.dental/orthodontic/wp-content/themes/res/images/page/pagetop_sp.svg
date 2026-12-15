@@ -1,0 +1,25 @@
+<svg id="pagetop_sp.svg" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120" height="120" viewBox="0 0 120 120">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill-rule: evenodd;
+      }
+
+      .cls-1 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #fff;
+        stroke-width: 2px;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="1530.03" y1="2185" x2="1650.03" y2="2065" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d1c3a2"/>
+      <stop offset="1" stop-color="#968152"/>
+    </linearGradient>
+  </defs>
+  <path id="長方形_710" data-name="長方形 710" class="cls-1" d="M1530.03,2064.99h120v120h-120v-120Z" transform="translate(-1530.03 -2065)"/>
+  <path id="長方形_536" data-name="長方形 536" class="cls-2" d="M1555.66,2139.62l33.43-33.63,33.42,33.63" transform="translate(-1530.03 -2065)"/>
+</svg>

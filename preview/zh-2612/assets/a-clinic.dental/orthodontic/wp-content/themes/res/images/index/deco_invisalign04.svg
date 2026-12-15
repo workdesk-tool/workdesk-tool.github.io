@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="150" viewBox="0 0 30 150">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #333;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <path id="deco_invisalign04.svg" class="cls-1" d="M490,10105v1H460V9956h30v1H461v148h29Z" transform="translate(-460 -9956)"/>
+</svg>

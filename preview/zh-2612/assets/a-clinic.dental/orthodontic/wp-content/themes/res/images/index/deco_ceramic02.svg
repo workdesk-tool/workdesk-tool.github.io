@@ -1,0 +1,11 @@
+<svg id="deco_ceramic02.svg" xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #333;
+      }
+    </style>
+  </defs>
+  <rect id="bdr" class="cls-1" width="200" height="1"/>
+  <rect id="bdr-2" data-name="bdr" class="cls-1" x="199" width="1" height="200"/>
+</svg>

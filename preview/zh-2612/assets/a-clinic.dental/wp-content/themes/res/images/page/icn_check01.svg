@@ -1,0 +1,16 @@
+<svg id="icn_check01.svg" xmlns="http://www.w3.org/2000/svg" width="41" height="41" viewBox="0 0 41 41">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #846f5c;
+      }
+
+      .cls-2 {
+        fill: #fff;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <rect id="長方形_1" data-name="長方形 1" class="cls-1" width="41" height="41"/>
+  <path id="svg" class="cls-2" d="M1112.46,660.343l-7.74-7.735,2.32-2.333,5.42,5.416,11.99-11.99,2.32,2.324Z" transform="translate(-1095 -632)"/>
+</svg>

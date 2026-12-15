@@ -1,0 +1,21 @@
+<svg id="pagetop.svg" xmlns="http://www.w3.org/2000/svg" width="82" height="82" viewBox="0 0 82 82">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #504845;
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        fill: none;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <circle id="楕円形_2" data-name="楕円形 2" class="cls-1" cx="41" cy="41" r="40"/>
+  <path id="長方形_536" data-name="長方形 536" class="cls-2" d="M1842.83,24219.3l16.71-16.8,16.72,16.8" transform="translate(-1819 -24171)"/>
+</svg>

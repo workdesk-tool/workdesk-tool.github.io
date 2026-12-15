@@ -1,0 +1,11 @@
+<svg id="deco_feature06.svg" xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <rect id="bdr" class="cls-1" width="1" height="50"/>
+  <rect id="bdr-2" data-name="bdr" class="cls-1" width="50" height="1"/>
+</svg>
